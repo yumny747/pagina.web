@@ -1,0 +1,18 @@
+Listas:una lista o secuencia es un tipo de dato abstracto que representa una secuencia ordenada de valores
+donde el mismo valor puede ocurrir más de una vez. Un caso de una lista es una representación computacional del
+ concepto matemático de una secuencia finita. Las listas son un ejemplo básico de contenedores, cuando contienen 
+otros valores.
+ Si el mismo valor se repite varias veces, cada ocurrencia está considerada un elemento distinto.
+*Nodo:punto de intersección o unión de varios elementos que confluyen en el mismo lugar».
+
+*LISTAS CIRCULARESC
+Para este teme lo que hay que tener clara es la definicion de una lista circular es una especie de lista enlazada simple o doblemente enlazada, 
+pero que posee una característica adicional 
+para el desplazamiento dentro de la lista: esta no tiene fin.
+Para que la lista sea sin fin, el puntero siguiente del último elemento apuntará hacia el primer elemento
+ de la lista en lugar de apuntar al valor NULL, como hemos visto en el caso de listas enlazadas simples o doblemente enlazadas.
+
+*Caracteristicas Importantes de una Lista Circular 
+En las listas circulares, nunca se llega a una posición en la que ya no sea posible desplazarse. Cuando se llegue al último elemento, el desplazamiento volverá a comenzar desde el primer elemento.
+Para tener el control de la lista es mejor guardar ciertos elementos: el primer elemento, el último elemento y el número de elementos. Para ello, otra estructura será utilizada (no es obligatorio, pueden ser utilizadas variables).  
+Cualquiera que sea la posición en la lista, los punteros inicio y fin siempre apuntarán hacia el primer y el último elemento respectivamente.
